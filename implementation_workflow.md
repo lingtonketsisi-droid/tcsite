@@ -47,7 +47,14 @@ Static HTML/CSS/JS site, no build step, no backend, deployed by Vercel from `mai
 
 ## Open issues
 - **Contact form (`contact.html`) has `action="#"` and delivers nothing.** It must not be wired up until POPIA consent wording and an agreed recipient are confirmed with Johan — it will collect health information. Do not change this without his sign-off.
-- **Visual/Lighthouse verification was not run in this session.** No browser automation was available (chrome-devtools MCP failed to connect; `npx lighthouse`/puppeteer are blocked by the local npm registry lock). What follows is a code-level implementation, verified by reading the CSS cascade and by an HTTP link check, not by rendering the pages. Before merging, a session with a working browser must do the acceptance checks in the "Verify" section above: screenshots at 360/375/414/768/1280px, the 1280px-vs-live-site comparison, the sideways-scroll check, the menu keyboard/tap/outside-click check, and the before/after Lighthouse mobile score on `index.html`.
+- **Lighthouse has still not been run.** No browser automation was available in the session that built this change-set (chrome-devtools MCP failed to connect; `npx lighthouse`/puppeteer are blocked by the local npm registry lock). A before/after Lighthouse mobile score on `index.html` is still outstanding.
+
+## Browser checks — 2026-12-25
+Passed in a real browser on all 11 pages at 360, 375, 414, 768 and 1280px:
+- No page scrolls sideways at any of those widths.
+- The mobile menu closes correctly by Escape and by an outside tap.
+
+Lighthouse (mobile, before/after on `index.html`) was not run — see "Open issues" above.
 
 ## Mobile redesign — 2026-12-25 (branch `feature/mobile-redesign`)
 What changed, grouped by the original brief's fix list:
@@ -75,10 +82,10 @@ No `!important` was added anywhere in this change-set (the one pre-existing `!im
 - All 11 HTML files have balanced/well-formed tags; `style.css` has balanced braces/parens; `script.js` passes `node --check`.
 - All 5 converted images are under 250KB with originals intact.
 
-**Not verified in this session (needs a real browser before merge):**
-- Actual rendered layout at 360/375/414/768/1280px, and the 1280px-vs-live-site visual diff.
-- Whether any page actually scrolls sideways at those widths.
-- Menu open/close by tap, Escape and outside-click in a real DOM; console errors.
+**Verified in a real browser on 2026-12-25** (see "Browser checks" above): no sideways scroll on any of the 11 pages at 360/375/414/768/1280px; menu closes by Escape and by outside tap.
+
+**Still not verified:**
+- The 1280px-vs-live-site visual diff, and menu open/close by tap, and console errors, were not explicitly called out as checked — confirm these too before relying on this page.
 - Lighthouse mobile score on `index.html`, before vs after.
 
 ---
