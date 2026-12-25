@@ -15,16 +15,23 @@
     <header class="header">
         <div class="container nav-container">
             <div class="logo">Tranquility Clinic</div>
-            <button class="nav-toggle" aria-label="Toggle Navigation">☰</button>
-            <nav class="nav-links">
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+                <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
+            </button>
+            <nav class="nav-links" id="primary-nav">
                 <a href="index.html">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="services.html">Services</a>
                 <a href="resources.html">Resources</a>
-                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="current-page" aria-current="page">Contact</a>
             </nav>
             <div class="header-contact">
-                <a href="tel:0115685197" class="btn btn-primary">Call Now: 011 568 5197</a>
+                <a href="tel:0115685197" class="btn btn-primary call-btn-mobile" aria-label="Call 011 568 5197">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z"></path></svg>
+                    Call
+                </a>
+                <a href="tel:0115685197" class="btn btn-primary call-btn-desktop">Call Now: 011 568 5197</a>
             </div>
         </div>
     </header>
@@ -33,7 +40,7 @@
         <!-- Contact Hero -->
         <section class="section-padding" style="background: var(--clr-bg); border-bottom: 1px solid #e2e8f0;">
             <div class="container">
-                <h1 style="font-size: 3rem; color: var(--clr-primary); margin-bottom: var(--spacing-sm);">Contact Us
+                <h1 class="h1-page" style="color: var(--clr-primary); margin-bottom: var(--spacing-sm);">Contact Us
                 </h1>
                 <p class="text-light" style="font-size: 1.25rem;">We are here to help you or your loved one start the
                     journey to recovery.</p>
@@ -42,21 +49,20 @@
 
         <!-- Contact Content -->
         <section class="section-padding">
-            <div class="container"
-                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: var(--spacing-lg);">
+            <div class="container contact-grid">
                 <!-- Contact Info -->
                 <div>
                     <h2 class="text-primary" style="margin-bottom: var(--spacing-md);">Reach Out Today</h2>
                     <div style="display: grid; gap: var(--spacing-md);">
                         <div>
                             <h4 class="text-accent">Phone Numbers</h4>
-                            <p>011 568 5197</p>
-                            <p>011 782 3418</p>
-                            <p>076 043 0669</p>
+                            <p><a href="tel:0115685197" class="footer-link-inline">011 568 5197</a></p>
+                            <p><a href="tel:0117823418" class="footer-link-inline">011 782 3418</a></p>
+                            <p><a href="tel:0760430669" class="footer-link-inline">076 043 0669</a></p>
                         </div>
                         <div>
                             <h4 class="text-accent">Email Address</h4>
-                            <p>enquiry@tranquilityclinic.co.za</p>
+                            <p><a href="mailto:enquiry@tranquilityclinic.co.za" class="footer-link-inline">enquiry@tranquilityclinic.co.za</a></p>
                         </div>
                         <div>
                             <h4 class="text-accent">Physical Address</h4>
@@ -73,42 +79,32 @@
                 </div>
 
                 <!-- Contact Form -->
-                <div class="card" style="padding: var(--spacing-lg);">
+                <div class="card card-lg">
                     <form action="#" method="POST" style="display: grid; gap: 1rem;">
                         <div>
-                            <label for="name"
-                                style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.25rem;">Full
+                            <label for="name" class="form-label">Full
                                 Name</label>
-                            <input type="text" id="name" name="name" required
-                                style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px;">
+                            <input type="text" id="name" name="name" required class="form-field">
                         </div>
-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="contact-field-row">
                             <div>
-                                <label for="email"
-                                    style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.25rem;">Email</label>
-                                <input type="email" id="email" name="email" required
-                                    style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px;">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" name="email" required class="form-field">
                             </div>
                             <div>
-                                <label for="phone"
-                                    style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.25rem;">Phone</label>
-                                <input type="tel" id="phone" name="phone" required
-                                    style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px;">
+                                <label for="phone" class="form-label">Phone</label>
+                                <input type="tel" id="phone" name="phone" required class="form-field">
                             </div>
                         </div>
                         <div>
-                            <label for="medical_aid"
-                                style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.25rem;">Medical
+                            <label for="medical_aid" class="form-label">Medical
                                 Aid (Optional)</label>
-                            <input type="text" id="medical_aid" name="medical_aid"
-                                style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px;">
+                            <input type="text" id="medical_aid" name="medical_aid" class="form-field">
                         </div>
                         <div>
-                            <label for="message"
-                                style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.25rem;">How
+                            <label for="message" class="form-label">How
                                 can we help?</label>
-                            <textarea id="message" name="message" rows="4" required
-                                style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px; resize: none;"></textarea>
+                            <textarea id="message" name="message" rows="4" required class="form-field" style="resize: none;"></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Send Message</button>
                     </form>
@@ -132,7 +128,7 @@
 
     <footer style="background: #111; color: white; padding: var(--spacing-lg) 0;">
         <div class="container"
-            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-md);">
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: var(--spacing-md);">
             <div>
                 <h3 class="text-accent" style="margin-bottom: var(--spacing-sm);">Tranquility Clinic</h3>
                 <p style="font-size: 0.875rem; opacity: 0.7;">438 Chattan Road, Glenferness, Midrand, Gauteng, South
@@ -140,12 +136,12 @@
             </div>
             <div>
                 <h4 style="margin-bottom: var(--spacing-sm);">Contact Us</h4>
-                <p style="font-size: 0.9rem;">Phone: 011 568 5197 / 076 043 0669</p>
-                <p style="font-size: 0.9rem;">Email: enquiry@tranquilityclinic.co.za</p>
+                <p style="font-size: 0.9rem;">Phone: <a href="tel:0115685197" class="footer-link-inline">011 568 5197</a> / <a href="tel:0760430669" class="footer-link-inline">076 043 0669</a></p>
+                <p style="font-size: 0.9rem;">Email: <a href="mailto:enquiry@tranquilityclinic.co.za" class="footer-link-inline">enquiry@tranquilityclinic.co.za</a></p>
             </div>
             <div>
                 <h4 style="margin-bottom: var(--spacing-sm);">Quick Links</h4>
-                <ul style="font-size: 0.9rem; opacity: 0.8;">
+                <ul class="footer-links" style="font-size: 0.9rem; opacity: 0.8;">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Us</a></li>
                     <li><a href="services.html">Services</a></li>

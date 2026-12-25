@@ -15,16 +15,23 @@
     <header class="header">
         <div class="container nav-container">
             <div class="logo">Tranquility Clinic</div>
-            <button class="nav-toggle" aria-label="Toggle Navigation">☰</button>
-            <nav class="nav-links">
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+                <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
+            </button>
+            <nav class="nav-links" id="primary-nav">
                 <a href="index.html">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="services.html">Services</a>
-                <a href="resources.html" class="active">Resources</a>
+                <a href="resources.html" class="current-page" aria-current="page">Resources</a>
                 <a href="contact.html">Contact</a>
             </nav>
             <div class="header-contact">
-                <a href="tel:0115685197" class="btn btn-primary">Call Now: 011 568 5197</a>
+                <a href="tel:0115685197" class="btn btn-primary call-btn-mobile" aria-label="Call 011 568 5197">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z"></path></svg>
+                    Call
+                </a>
+                <a href="tel:0115685197" class="btn btn-primary call-btn-desktop">Call Now: 011 568 5197</a>
             </div>
         </div>
     </header>
@@ -41,7 +48,7 @@
                 <article class="featured-article">
                     <a href="discovery-health-rehab-coverage.html" style="display: contents; color: inherit; text-decoration: none;">
                         <div class="featured-image-wrapper">
-                            <img src="/images/tc.png" alt="Discovery Health Rehab Coverage">
+                            <img src="/images/tc.webp" alt="Discovery Health Rehab Coverage" width="1364" height="813">
                         </div>
                         <div class="featured-content">
                             <span class="blog-category">Medical Aid Guide</span>
@@ -61,7 +68,7 @@
                 <div class="magazine-grid">
                     <!-- Card 2 -->
                     <article class="magazine-card">
-                        <img src="/images/tcoutdoors.png" alt="GEMS Rehab Cover" class="magazine-card-img">
+                        <img src="/images/tcoutdoors.webp" alt="GEMS Rehab Cover" class="magazine-card-img" width="1439" height="815" loading="lazy">
                         <div class="magazine-card-content">
                             <span class="blog-category">Family Support</span>
                             <h2 class="blog-title" style="font-size: 1.25rem;">GEMS Rehab Cover: A Guide for Government Employees</h2>
@@ -72,7 +79,7 @@
 
                     <!-- Card 3 -->
                     <article class="magazine-card">
-                        <img src="/images/tcpool.png" alt="Clinical Guidance" class="magazine-card-img">
+                        <img src="/images/tcpool.webp" alt="Clinical Guidance" class="magazine-card-img" width="1437" height="811" loading="lazy">
                         <div class="magazine-card-content">
                             <span class="blog-category">Clinical Guidance</span>
                             <h2 class="blog-title" style="font-size: 1.25rem;">The Role of PMB in Substance Abuse Treatment</h2>
@@ -83,7 +90,7 @@
 
                     <!-- Card 4 -->
                     <article class="magazine-card">
-                        <img src="/images/tcbedroom.png" alt="Recovery Education" class="magazine-card-img">
+                        <img src="/images/tcbedroom.webp" alt="Recovery Education" class="magazine-card-img" width="1431" height="810" loading="lazy">
                         <div class="magazine-card-content">
                             <span class="blog-category">Recovery Education</span>
                             <h2 class="blog-title" style="font-size: 1.25rem;">Managing Triggers and Anxiety in Early Sobriety</h2>
@@ -94,7 +101,7 @@
 
                     <!-- Card 5 -->
                     <article class="magazine-card">
-                        <img src="/images/whoweare.png" alt="Treatment Plans" class="magazine-card-img">
+                        <img src="/images/whoweare.webp" alt="Treatment Plans" class="magazine-card-img" width="714" height="473" loading="lazy">
                         <div class="magazine-card-content">
                             <span class="blog-category">Treatment Plans</span>
                             <h2 class="blog-title" style="font-size: 1.25rem;">Inpatient vs. Outpatient: Clinical Care Comparison</h2>
@@ -105,7 +112,7 @@
 
                     <!-- Card 6 -->
                     <article class="magazine-card">
-                        <img src="/images/Fedhealth.png" alt="Medical Aid Guide" class="magazine-card-img" style="object-position: center; padding: 2rem; background: #fff; object-fit: contain;">
+                        <img src="/images/Fedhealth.png" alt="Medical Aid Guide" class="magazine-card-img" width="492" height="102" loading="lazy" style="object-position: center; padding: 2rem; background: #fff; object-fit: contain;">
                         <div class="magazine-card-content">
                             <span class="blog-category">Medical Aid Guide</span>
                             <h2 class="blog-title" style="font-size: 1.25rem;">Fedhealth Rehab Cover and Addiction Treatment Benefits</h2>
@@ -122,7 +129,7 @@
             <div class="container">
                 <div style="text-align: center; margin-bottom: var(--spacing-md);">
                     <span class="eyebrow-label">VIDEO RESOURCES</span>
-                    <h2 class="text-primary" style="font-family: var(--ff-heading); font-size: 2.5rem; margin-bottom: var(--spacing-sm); color: var(--clr-primary);">Watch & Learn</h2>
+                    <h2 class="text-primary h2-section" style="font-family: var(--ff-heading); margin-bottom: var(--spacing-sm); color: var(--clr-primary);">Watch & Learn</h2>
                     <p class="text-light" style="font-size: 1.125rem; max-width: 600px; margin: 0 auto;">Featured on national television, these stories showcase the realities of addiction and the transformative work happening at Tranquility Clinic — helping individuals take the first step toward recovery.</p>
                 </div>
 
@@ -247,7 +254,7 @@
         <!-- CTA Section -->
         <section class="cta-section" style="padding: var(--spacing-md) 0 var(--spacing-lg);">
             <div class="container cta-content">
-                <h2 style="font-size: 2.5rem; margin-bottom: var(--spacing-sm);">Need confidential guidance?</h2>
+                <h2 class="h2-section" style="margin-bottom: var(--spacing-sm);">Need confidential guidance?</h2>
                 <p style="font-size: 1.125rem; margin-bottom: var(--spacing-md); opacity: 0.9;">Our admissions team can
                     assist with questions, treatment options, and medical aid verification.</p>
                 <a href="contact.html" class="btn btn-accent">Speak to Admissions</a>
@@ -257,7 +264,7 @@
 
     <footer style="background: #111; color: white; padding: var(--spacing-md) 0 var(--spacing-lg);">
         <div class="container"
-            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-md);">
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: var(--spacing-md);">
             <div>
                 <h3 class="text-accent" style="margin-bottom: var(--spacing-sm);">Tranquility Clinic</h3>
                 <p style="font-size: 0.875rem; opacity: 0.7;">438 Chattan Road, Glenferness, Midrand, Gauteng, South
@@ -265,12 +272,12 @@
             </div>
             <div>
                 <h4 style="margin-bottom: var(--spacing-sm);">Contact Us</h4>
-                <p style="font-size: 0.9rem;">Phone: 011 568 5197 / 076 043 0669</p>
-                <p style="font-size: 0.9rem;">Email: enquiry@tranquilityclinic.co.za</p>
+                <p style="font-size: 0.9rem;">Phone: <a href="tel:0115685197" class="footer-link-inline">011 568 5197</a> / <a href="tel:0760430669" class="footer-link-inline">076 043 0669</a></p>
+                <p style="font-size: 0.9rem;">Email: <a href="mailto:enquiry@tranquilityclinic.co.za" class="footer-link-inline">enquiry@tranquilityclinic.co.za</a></p>
             </div>
             <div>
                 <h4 style="margin-bottom: var(--spacing-sm);">Quick Links</h4>
-                <ul style="font-size: 0.9rem; opacity: 0.8;">
+                <ul class="footer-links" style="font-size: 0.9rem; opacity: 0.8;">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Us</a></li>
                     <li><a href="services.html">Services</a></li>

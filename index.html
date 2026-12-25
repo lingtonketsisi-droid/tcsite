@@ -15,16 +15,23 @@
     <header class="header">
         <div class="container nav-container">
             <div class="logo">Tranquility Clinic</div>
-            <button class="nav-toggle" aria-label="Toggle Navigation">☰</button>
-            <nav class="nav-links">
-                <a href="index.html">Home</a>
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+                <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
+            </button>
+            <nav class="nav-links" id="primary-nav">
+                <a href="index.html" class="current-page" aria-current="page">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="services.html">Services</a>
                 <a href="resources.html">Resources</a>
                 <a href="contact.html">Contact</a>
             </nav>
             <div class="header-contact">
-                <a href="tel:0115685197" class="btn btn-primary">Call Now: 011 568 5197</a>
+                <a href="tel:0115685197" class="btn btn-primary call-btn-mobile" aria-label="Call 011 568 5197">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z"></path></svg>
+                    Call
+                </a>
+                <a href="tel:0115685197" class="btn btn-primary call-btn-desktop">Call Now: 011 568 5197</a>
             </div>
         </div>
     </header>
@@ -39,7 +46,7 @@
                     <h1 class="hero-title">A safe haven for peace, recovery, and lasting freedom.</h1>
                     <p style="font-size: 1.25rem; margin-bottom: var(--spacing-md);">Compassionate, effective treatment
                         for drug, alcohol, and substance abuse in a healing environment.</p>
-                    <div style="display: flex; gap: var(--spacing-sm);">
+                    <div class="hero-actions">
                         <a href="contact.html" class="btn btn-accent">Get Help Now</a>
                         <a href="contact.html" class="btn btn-outline"
                             style="border-color: white; color: white;">Contact Us</a>
@@ -52,11 +59,11 @@
         <!-- As Featured On TV Section -->
         <section class="featured-tv-section section-padding-sm animate-fade-up">
             <div class="container">
-                <div class="card" style="padding: var(--spacing-lg);">
+                <div class="card card-lg">
                     <div class="featured-tv-layout">
                         <!-- Content Side -->
                         <div class="featured-tv-content">
-                            <img src="/images/mzansi-wethu-logo.png" alt="Mzansi Wethu Logo" style="max-height: 50px; width: auto; margin-bottom: 1rem; object-fit: contain; display: block;">
+                            <img src="/images/mzansi-wethu-logo.png" alt="Mzansi Wethu Logo" width="297" height="170" style="max-height: 50px; width: auto; margin-bottom: 1rem; object-fit: contain; display: block;" loading="lazy">
                             <span class="eyebrow-label">AS FEATURED ON TV</span>
                             <h2 style="font-size: 2.25rem; font-family: var(--ff-heading); margin-bottom: var(--spacing-sm); color: var(--clr-primary);">Featured on Mzansi Wethu</h2>
                             <p class="text-light" style="font-size: 1.125rem; margin-bottom: var(--spacing-md); line-height: 1.6; max-width: 500px;">
@@ -91,25 +98,25 @@
                 <div class="medical-aid-card">
                     <div class="marquee-container">
                         <div class="marquee-content">
-                            <img src="/images/discovery-health_0.jpg" alt="Discovery Health" class="medical-aid-logo">
-                            <img src="/images/bonitas_0.jpg" alt="Bonitas" class="medical-aid-logo">
-                            <img src="/images/momentum-health_0.jpg" alt="Momentum Health" class="medical-aid-logo">
-                            <img src="/images/Fedhealth.png" alt="Fedhealth" class="medical-aid-logo">
-                            <img src="/images/BestMed.png" alt="BestMed" class="medical-aid-logo">
-                            <img src="/images/GEMS-Logo-PNG-e15675916775141.png" alt="GEMS" class="medical-aid-logo">
-                            <img src="/images/medihelp_logo_thumbnail.jpg" alt="Medihelp" class="medical-aid-logo">
-                            <img src="/images/Keyhealth.png" alt="Keyhealth" class="medical-aid-logo">
+                            <img src="/images/discovery-health_0.jpg" alt="Discovery Health" class="medical-aid-logo" width="800" height="626" loading="lazy">
+                            <img src="/images/bonitas_0.jpg" alt="Bonitas" class="medical-aid-logo" width="800" height="626" loading="lazy">
+                            <img src="/images/momentum-health_0.jpg" alt="Momentum Health" class="medical-aid-logo" width="800" height="626" loading="lazy">
+                            <img src="/images/Fedhealth.png" alt="Fedhealth" class="medical-aid-logo" width="492" height="102" loading="lazy">
+                            <img src="/images/BestMed.png" alt="BestMed" class="medical-aid-logo" width="1000" height="1000" loading="lazy">
+                            <img src="/images/GEMS-Logo-PNG-e15675916775141.png" alt="GEMS" class="medical-aid-logo" width="600" height="424" loading="lazy">
+                            <img src="/images/medihelp_logo_thumbnail.jpg" alt="Medihelp" class="medical-aid-logo" width="400" height="400" loading="lazy">
+                            <img src="/images/Keyhealth.png" alt="Keyhealth" class="medical-aid-logo" width="512" height="512" loading="lazy">
                         </div>
                         <!-- Duplicate for seamless loop -->
                         <div class="marquee-content" aria-hidden="true">
-                            <img src="/images/discovery-health_0.jpg" alt="Discovery Health" class="medical-aid-logo">
-                            <img src="/images/bonitas_0.jpg" alt="Bonitas" class="medical-aid-logo">
-                            <img src="/images/momentum-health_0.jpg" alt="Momentum Health" class="medical-aid-logo">
-                            <img src="/images/Fedhealth.png" alt="Fedhealth" class="medical-aid-logo">
-                            <img src="/images/BestMed.png" alt="BestMed" class="medical-aid-logo">
-                            <img src="/images/GEMS-Logo-PNG-e15675916775141.png" alt="GEMS" class="medical-aid-logo">
-                            <img src="/images/medihelp_logo_thumbnail.jpg" alt="Medihelp" class="medical-aid-logo">
-                            <img src="/images/Keyhealth.png" alt="Keyhealth" class="medical-aid-logo">
+                            <img src="/images/discovery-health_0.jpg" alt="Discovery Health" class="medical-aid-logo" width="800" height="626" loading="lazy">
+                            <img src="/images/bonitas_0.jpg" alt="Bonitas" class="medical-aid-logo" width="800" height="626" loading="lazy">
+                            <img src="/images/momentum-health_0.jpg" alt="Momentum Health" class="medical-aid-logo" width="800" height="626" loading="lazy">
+                            <img src="/images/Fedhealth.png" alt="Fedhealth" class="medical-aid-logo" width="492" height="102" loading="lazy">
+                            <img src="/images/BestMed.png" alt="BestMed" class="medical-aid-logo" width="1000" height="1000" loading="lazy">
+                            <img src="/images/GEMS-Logo-PNG-e15675916775141.png" alt="GEMS" class="medical-aid-logo" width="600" height="424" loading="lazy">
+                            <img src="/images/medihelp_logo_thumbnail.jpg" alt="Medihelp" class="medical-aid-logo" width="400" height="400" loading="lazy">
+                            <img src="/images/Keyhealth.png" alt="Keyhealth" class="medical-aid-logo" width="512" height="512" loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -130,7 +137,7 @@
 
                 <div class="featured-insights-grid">
                     <!-- Primary Featured Article -->
-                    <article class="blog-card" style="padding: var(--spacing-lg);">
+                    <article class="blog-card card-lg">
                         <span class="blog-category">Medical Aid Guide</span>
                         <h3 class="blog-title" style="font-size: 1.75rem;">Does Discovery Medical Aid Cover Drug &
                             Alcohol
@@ -139,7 +146,7 @@
                             Health's
                             comprehensive coverage for substance abuse treatment, including the authorisation process,
                             benefit limits, and access to premier rehabilitation facilities like Tranquility Clinic.</p>
-                        <a href="blog-post-template.html" class="blog-link">Read Article</a>
+                        <a href="discovery-health-rehab-coverage.html" class="blog-link">Read Article</a>
                     </article>
 
                     <!-- Secondary Articles Column -->
@@ -149,7 +156,7 @@
                             <h3 class="blog-title">GEMS Medical Aid Rehab Benefits Explained</h3>
                             <p class="blog-excerpt">A detailed look at how GEMS supports your journey to recovery with
                                 specialised benefits for mental health and addiction care.</p>
-                            <a href="blog-post-template.html" class="blog-link">Read Article</a>
+                            <a href="gems-medical-aid-rehab-benefits.html" class="blog-link">Read Article</a>
                         </article>
 
                         <article class="blog-card">
@@ -157,7 +164,7 @@
                             <h3 class="blog-title">Fedhealth and Rehab: What Is Covered?</h3>
                             <p class="blog-excerpt">Understanding your Fedhealth plan's specific provisions for
                                 residential treatment and long-term recovery support.</p>
-                            <a href="blog-post-template.html" class="blog-link">Read Article</a>
+                            <a href="fedhealth-rehab-coverage.html" class="blog-link">Read Article</a>
                         </article>
                     </div>
                 </div>
@@ -168,12 +175,12 @@
         <section id="programmes" class="section-padding">
             <div class="container">
                 <div style="text-align: center; margin-bottom: var(--spacing-md);">
-                    <h2 class="section-title" style="font-size: 2.5rem;">Our Treatment Programmes</h2>
+                    <h2 class="section-title h2-section">Our Treatment Programmes</h2>
                     <p class="text-light">Comprehensive care tailored to your unique journey.</p>
                 </div>
 
                 <div
-                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-md);">
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: var(--spacing-md);">
                     <!-- In-Patient -->
                     <div class="card">
                         <h3 class="text-accent" style="margin-bottom: var(--spacing-sm);">In-Patient Treatment</h3>
@@ -219,9 +226,9 @@
         <!-- Mission -->
         <section class="section-padding" style="background-color: var(--clr-primary); color: var(--clr-white);">
             <div class="container"
-                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg); align-items: center;">
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: var(--spacing-lg); align-items: center;">
                 <div>
-                    <h2 style="font-size: 2.5rem; margin-bottom: var(--spacing-sm);">Our Mission & Approach</h2>
+                    <h2 class="h2-section" style="margin-bottom: var(--spacing-sm);">Our Mission & Approach</h2>
                     <p style="margin-bottom: var(--spacing-md); opacity: 0.9;">Treating mind, body & spirit with dignity
                         and care. We provide a safe, peaceful environment designed for healing and personal growth.</p>
                     <a href="about.html" class="btn btn-accent">Read Our Story</a>
@@ -246,7 +253,7 @@
 
     <footer style="background: #111; color: white; padding: var(--spacing-lg) 0;">
         <div class="container"
-            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-md);">
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: var(--spacing-md);">
             <div>
                 <h3 class="text-accent" style="margin-bottom: var(--spacing-sm);">Tranquility Clinic</h3>
                 <p style="font-size: 0.875rem; opacity: 0.7;">438 Chattan Road, Glenferness, Midrand, Gauteng, South
@@ -254,12 +261,12 @@
             </div>
             <div>
                 <h4 style="margin-bottom: var(--spacing-sm);">Contact Us</h4>
-                <p style="font-size: 0.9rem;">Phone: 011 568 5197 / 076 043 0669</p>
-                <p style="font-size: 0.9rem;">Email: enquiry@tranquilityclinic.co.za</p>
+                <p style="font-size: 0.9rem;">Phone: <a href="tel:0115685197" class="footer-link-inline">011 568 5197</a> / <a href="tel:0760430669" class="footer-link-inline">076 043 0669</a></p>
+                <p style="font-size: 0.9rem;">Email: <a href="mailto:enquiry@tranquilityclinic.co.za" class="footer-link-inline">enquiry@tranquilityclinic.co.za</a></p>
             </div>
             <div>
                 <h4 style="margin-bottom: var(--spacing-sm);">Quick Links</h4>
-                <ul style="font-size: 0.9rem; opacity: 0.8;">
+                <ul class="footer-links" style="font-size: 0.9rem; opacity: 0.8;">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Us</a></li>
                     <li><a href="services.html">Services</a></li>
