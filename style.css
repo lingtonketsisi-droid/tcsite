@@ -325,7 +325,7 @@ textarea.form-field {
 
 @media (max-width: 1023px) {
     .logo {
-        font-size: 1rem;
+        font-size: 1.25rem;
         order: 1;
     }
 }
@@ -413,7 +413,8 @@ textarea.form-field {
 
 @media (max-width: 1023px) {
     .header-contact {
-        order: 2;
+        /* Header call button lives in the fixed mobile call bar instead, below 1024px */
+        display: none;
     }
 }
 
@@ -421,27 +422,8 @@ textarea.form-field {
     display: none;
 }
 
-.call-btn-mobile {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    padding: 0.5rem 0.75rem;
-    font-size: 0.8125rem;
-    white-space: nowrap;
-}
-
-.call-btn-mobile svg {
-    width: 15px;
-    height: 15px;
-    flex-shrink: 0;
-}
-
 @media (min-width: 1024px) {
     .nav-toggle {
-        display: none;
-    }
-
-    .call-btn-mobile {
         display: none;
     }
 
@@ -478,6 +460,48 @@ textarea.form-field {
         background: none;
         font-weight: 700;
     }
+}
+
+/* Fixed mobile call bar - replaces the header call button below 1024px */
+.mobile-call-bar {
+    display: none;
+}
+
+@media (max-width: 1023px) {
+    body {
+        /* Reserve space so the fixed bar never covers the footer or a form's submit button */
+        padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .mobile-call-bar {
+        display: block;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 500;
+        /* Stays below the header's open mobile menu (z-index: 1000) */
+        background: var(--clr-white);
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
+        box-shadow: var(--shadow-md);
+        padding: 0.5rem 1.25rem calc(0.5rem + env(safe-area-inset-bottom, 0px));
+    }
+}
+
+.mobile-call-bar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    min-height: 48px;
+    border-radius: var(--radius);
+}
+
+.mobile-call-bar-btn svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
 }
 
 /* Hero Section */
